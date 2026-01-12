@@ -16,11 +16,11 @@ HIDDEN_DIM = 128
 OUTPUT_DIM = 5  # the 5 classes
 N_LAYERS = 2    # we use 2 layers to make the model 'deeper'
 
-# instance of the model
+#instance of the model
 device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 model_lstm_w2v_agenda_classifier_loaded = IntentClassifierLSTM(embedding_tensor, HIDDEN_DIM, OUTPUT_DIM, N_LAYERS)
 model_lstm_w2v_agenda_classifier_loaded =model_lstm_w2v_agenda_classifier_loaded.to(device)
-# it load the dictionary with the weights inside the model
+#it load the dictionary with the weights inside the model
 model_lstm_w2v_agenda_classifier_loaded.load_state_dict(torch.load(os.path.join(relative_path, 'model_lstm_w2v_agenda_classifier.pth'), map_location=device))
 model_lstm_w2v_agenda_classifier_loaded.eval() # set the model to evaluation mode
 """
