@@ -1,0 +1,4550 @@
+[
+    {
+        "text": "Aggiungi al calendario la riunione con il team per domani.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna un appuntamento dal dentista venerdì mattina alle 10.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Ho un impegno alle 14:30 di lunedì che devo inserire.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa la call con i clienti per dopodomani alle 16.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Registra una lezione di yoga settimanale ogni mercoledì.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei fissare un pranzo di lavoro con Giulia martedì prossimo.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Inserisci l'esame di storia dell'arte in agenda a giugno.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Per la prossima settimana, aggiungi un corso di aggiornamento.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Pianifica la mia giornata di studio per il weekend di Pasqua.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Dovrei mettere in agenda l'incontro con il professore.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segnami che devo fare la spesa al ritorno dal lavoro.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metto un promemoria per chiamare Mario alle 18:00.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Lunedì ho un controllo da programmare in ospedale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma una serata fuori con gli amici sabato.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fai in modo che ricordi il compleanno di mia madre a maggio.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Ricordami di pagare le bollette prima della scadenza del 30.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Nuova voce: visita oculistica alle 10:00 il 12 Novembre.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Da domani inizia il mio nuovo turno di palestra alle 7.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Includi l'appuntamento per la revisione auto il 5 del mese.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Ho bisogno di un promemoria per l'acquisto dei biglietti del concerto.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Voglio inserire un blocco di tempo per la lettura.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi al mio calendario un evento chiamato 'Test Progetto'.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma di vedermi con il mio tutor.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un'ora per la preparazione del discorso.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti il rinnovo della patente tra un mese.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Dovrei segnare la consegna del report entro giovedì.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei mettere un promemoria per le medicine serali.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Inizia una ricorrenza mensile per le pulizie.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Mi serve un allarme per svegliarmi presto.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi l'orario di ricevimento del professore.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Registra una riunione di brainstorming.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo fissare il tagliando della macchina.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Inserisci il viaggio di lavoro a Londra.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna la data del matrimonio di mio cugino.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Ho un'attività da fare alle 8:45 di mattina.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti una pausa caffè nel pomeriggio.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Promemoria per ritirare i vestiti in tintoria.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo prenotare il ristorante per stasera, segnalo.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un incontro con la banca.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei segnare il mio turno in biblioteca.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi un'ora per l'allenamento quotidiano.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Pianifica la preparazione della cena.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un promemoria ricorrente per l'acqua.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo fissare una visita specialistica.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Registra il mio orario di rientro.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi al calendario la festa di compleanno.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna che devo comprare i regali di Natale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un momento per la meditazione.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei inserire il mio volo di ritorno.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Dovrei segnare la fine del mio abbonamento.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma un controllo del pc.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi una chiamata importante alle 11.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa la presentazione del progetto.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna una riunione di team building.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Inserisci l'ora per andare a prendere i bambini.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti una scadenza per il pagamento delle tasse.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Ho un'intervista da segnare nel weekend.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Registra il mio turno di lavoro straordinario.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei pianificare una giornata di volontariato.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi il mio viaggio in treno.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un appuntamento per il colloquio.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna l'apertura della nuova mostra.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Inserisci un promemoria per l'anniversario.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metto un blocco di tempo per scrivere.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo segnare la riunione con i capi progetto.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa l'inizio della stagione sportiva.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi un check-up medico annuale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma una sessione di studio intensivo.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segnami che devo ritirare il passaporto.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei inserire la scadenza per la borsa di studio.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un promemoria per il cambio dell'ora legale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi al calendario la mia vacanza.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un'ora per la pulizia dei denti.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna l'incontro con il mio avvocato.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo registrare la data di acquisto del prodotto.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Pianifica una serata giochi con la famiglia.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Inserisci il mio impegno mattutino.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metto un promemoria per l'uso dei farmaci.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi una data per il battesimo.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un'ora per il mio hobby.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna il mio orario di lezione di guida.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo inserire un'uscita con il cane.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma una manutenzione di casa.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei fissare un taglio di capelli.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi al calendario il festival musicale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna la prima della nuova stagione TV.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa una sessione di ripasso.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Inserisci il giorno del trasloco.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un appuntamento per la riparazione.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Dovrei segnare la festa di pensionamento.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi un pranzo con i nonni.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma un weekend in montagna.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna il ritiro dei referti medici.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei fissare il mio orario di pausa.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un promemoria per innaffiare le piante.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo inserire la mia visita oculistica.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un incontro con l'assicurazione.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi una ricorrenza per la ginnastica.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna un check-in sul progetto.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un promemoria per spedire il pacco.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei pianificare l'acquisto dei mobili.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi al calendario il mio turno di guardia.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un'uscita di gruppo.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna l'inizio della dieta settimanale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo inserire la lezione di ballo del martedì.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma di chiamare il fornitore entro domani.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei fissare un incontro privato.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi al calendario l'evento di beneficenza.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna l'ora per la toelettatura del cane.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un appuntamento con il commercialista.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Inserisci la scadenza del pagamento delle rate.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un blocco di tempo per la gestione della posta.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Dovrei segnare la data per il prelievo del sangue.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi una riunione con i capi progetto.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un'ora per la preparazione del discorso per la tesi.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna l'inizio del corso intensivo di programmazione.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo inserire un'attività di follow-up.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma un incontro settimanale con il mio team.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei fissare la mia seduta di fisioterapia.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi al calendario l'evento per la cena di Natale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna che devo comprare i regali per l'amico segreto.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un momento per la revisione del budget.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei inserire il mio appuntamento con l'estetista.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Dovrei segnare la fine del mio periodo di prova.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma una sessione di pulizia del disco rigido.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi una videochiamata con la famiglia.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa la consegna del progetto finale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna una riunione di allineamento del team.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Inserisci l'ora per la gita scolastica dei bambini.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti una scadenza per l'iscrizione all'evento.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Ho un test medico da segnare nel weekend.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Registra il mio orario di arrivo in ufficio.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei pianificare una giornata di shopping.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi la mia partenza in aereo.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un appuntamento per il rinnovo del passaporto.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna l'inaugurazione del nuovo ufficio.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Inserisci un promemoria per la vaccinazione.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metto un blocco di tempo per imparare il tedesco.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo segnare la riunione con gli azionisti.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa la data per la festa aziendale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi una sessione di revisione del codice.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma una visita al museo.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segnami che devo ritirare le medicine in farmacia.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei inserire la scadenza per la presentazione.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un promemoria per la manutenzione del giardino.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi al calendario la mia prossima gara.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un'ora per il mio appuntamento con l'ortopedico.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna l'incontro con il mio consulente finanziario.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo registrare la data di inizio del progetto.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Pianifica una giornata di relax e benessere.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Inserisci il mio impegno pomeridiano con la nonna.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metto un promemoria per l'iscrizione all'università.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi una data per la cresima di mio nipote.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un'ora per lo studio individuale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna il mio orario di lezione di musica.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo inserire un'uscita al parco con gli amici.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma una riparazione del tetto.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei fissare un controllo dentistico.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi al calendario l'inizio delle Olimpiadi.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna la data di rilascio del nuovo videogioco.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa una sessione di esercizio mattutino.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Inserisci il giorno della sagra di paese.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un appuntamento per l'incontro con la preside.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Dovrei segnare la festa di laurea di Chiara.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi un aperitivo con i colleghi.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma un weekend romantico.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna il ritiro della carta d'identità.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei fissare il mio orario di colazione.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un promemoria per ricaricare la macchina elettrica.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo inserire la mia seduta dallo psicologo.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un incontro per la pianificazione fiscale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi una ricorrenza bisettimanale per la piscina.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna un check-in con il cliente principale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un promemoria per comprare il cibo per il gatto.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei pianificare l'organizzazione del garage.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi al calendario il mio turno di volontariato.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un'uscita per un trekking.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna la giornata di formazione sul nuovo software.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo inserire l'orario di rientro dalle ferie.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma la revisione della strategia di marketing.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei fissare un appuntamento con il mio mentore.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi al calendario il concerto della band locale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna il mio appuntamento con l'ufficio anagrafe.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa una sessione di allenamento con il personal trainer.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Inserisci il giorno del ricevimento del pacco importante.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un promemoria per aggiornare il curriculum vitae.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Dovrei segnare la data per il corso di cucina.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi la riunione con il consiglio di amministrazione.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma una visita alla casa dei miei genitori.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna la data del rinnovo della tessera sportiva.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei fissare un incontro per discutere il mio aumento.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un promemoria per la dichiarazione dei redditi.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo inserire l'orario di inizio del mio viaggio in auto.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa una ricorrenza per la pulizia della macchina.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi una chiamata con l'amministratore di condominio.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna la data per la consegna del regalo.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un blocco di tempo per la gestione delle email.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei pianificare il mio tempo libero serale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi al calendario la serata pizza con i vicini.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un'uscita al cinema con un amico.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna il mio appuntamento con l'analista.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo registrare la fine della garanzia del prodotto.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma un cambio di stagione dell'armadio.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei fissare un consulto legale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi al calendario il saggio di danza.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna che devo ritirare il certificato.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa una sessione di scrittura del blog.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Inserisci il giorno del festival di musica elettronica.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un appuntamento per l'incontro con i fornitori.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Dovrei segnare la data per la visita alla galleria d'arte.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi un picnic con i colleghi.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma una pulizia approfondita della casa.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna la data di registrazione all'esame.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei fissare il mio orario di sonno.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un promemoria per l'acquisto di un nuovo smartphone.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo inserire la mia seduta di agopuntura.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un incontro per la revisione del contratto.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi una ricorrenza per la lettura di articoli.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna un check-in sui progressi personali.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un promemoria per l'acquisto di un biglietto aereo.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei pianificare la mia routine di esercizi mattutini.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi al calendario l'ora del mio esame universitario.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa una videochiamata con la zia.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna il mio appuntamento con il cardiologo.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo registrare la fine del mio tirocinio.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma un giorno dedicato agli hobby.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei fissare un incontro con l'editore.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi al calendario la conferenza annuale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna che devo ritirare il pacco in posta.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa una sessione di pratica musicale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Inserisci il giorno del ricevimento del passaporto rinnovato.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un appuntamento per l'incontro con il notaio.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Dovrei segnare la festa di fidanzamento.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi una gita fuori porta.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma una giornata di shopping per i regali.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna la data di inizio del mio abbonamento.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei fissare il mio orario di allenamento serale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un promemoria per il rinnovo della carta di credito.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo inserire la mia seduta di massaggio.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un incontro per la risoluzione del problema.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi una ricorrenza per lo studio delle lingue.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna un check-in sul benessere emotivo.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un promemoria per prenotare il tavolo al ristorante.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei pianificare la mia routine di skincare.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi al calendario l'ora del mio colloquio di lavoro.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa una videochiamata di gruppo.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna il mio appuntamento con il nutrizionista.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo registrare la fine del mio periodo di ferie.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma una giornata di digital detox.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei fissare un incontro con il mio agente.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi al calendario la convention aziendale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna che devo ritirare il farmaco in farmacia.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa una sessione di ripasso per l'esame.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Inserisci il giorno del ricevimento dei documenti.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un appuntamento per l'incontro con il mio superiore.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Dovrei segnare la data per la cerimonia di premiazione.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi un brunch con gli amici.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma una visita medica generale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna la data del mio appuntamento con il meccanico.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un'ora per il mio check-in in hotel.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei aggiungere un corso di formazione professionale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti in agenda la chiusura del progetto entro il 15.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo segnare la riunione con i partner commerciali.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma la partecipazione al seminario di due giorni.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi un promemoria per chiamare l'ufficio entro le 10.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna un appuntamento per l'iscrizione a un nuovo club.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un blocco di tempo per la contabilità settimanale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Inserisci la data di scadenza della licenza software.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metto un promemoria per l'acquisto di materiale scolastico.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Dovrei pianificare una giornata di esami medici.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi al calendario la festa di Halloween.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa l'ora di inizio della teleconferenza internazionale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna un'attività di revisione del sito web.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo registrare la data di inizio dei lavori in casa.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma una ricorrenza per l'allenamento in bici.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei fissare una consultazione con il designer.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi un promemoria per cambiare l'olio della macchina.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna il mio turno di spazzamento strade.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa la data per la cerimonia di matrimonio.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Inserisci un appuntamento per la valutazione del performance.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un blocco di tempo per la gestione dei social media.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Dovrei segnare la fine del periodo di garanzia dell'elettrodomestico.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi una videochiamata con un potenziale cliente.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma una sessione di rilettura delle bozze.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna la data del ritiro del mio pacco in fermoposta.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei fissare un incontro con la famiglia per l'estate.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un promemoria per rinnovare l'abbonamento alla palestra.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo inserire la mia sessione con il logopedista.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un incontro per la pianificazione del menu settimanale.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi una ricorrenza per la cura delle piante d'appartamento.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna un check-in con la mia amica che vive all'estero.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un promemoria per controllare la scadenza dei documenti.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei pianificare il mio blocco di tempo per la scrittura creativa.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi al calendario l'orario del mio corso di tedesco.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa un'uscita al parco con il mio cane.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna il mio appuntamento con l'idraulico.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Devo registrare la fine del mio contratto di locazione.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Programma un giorno dedicato all'ordinamento dei file digitali.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei fissare un incontro con il mio agente assicurativo.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Aggiungi al calendario la visita guidata al castello.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Segna che devo ritirare gli occhiali nuovi.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Fissa una sessione di ripasso per l'interrogazione.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Inserisci il giorno del ricevimento della patente.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Metti un appuntamento per l'incontro con i genitori degli alunni.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Dovrei segnare la data per la festa di San Valentino.",
+        "intent": "CREA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Cosa ho in programma per la giornata di oggi?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Che impegni ho segnato per la prossima settimana?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora è fissato il mio primo appuntamento di domani?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando ho la prossima lezione universitaria di Chimica?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Fammi un riepilogo degli impegni di domani pomeriggio.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è il mio orario di università per mercoledì mattina?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho qualcosa di importante in agenda per il fine settimana?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Mostrami l'elenco degli eventi che ho in programma.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è qualche buco libero questo pomeriggio per una call?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando scade l'affitto dell'appartamento?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora è previsto l'arrivo del pacco Amazon?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è la data dell'incontro finale del progetto?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se ho un impegno il 25 dicembre a pranzo.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora devo essere in aeroporto per il volo?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Per quale giorno è stata fissata la consegna del mobile?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Cosa c'è in programma per le 17:00 di oggi?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Visualizza gli appuntamenti del mese prossimo.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è la mia prima cosa da fare in lista?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un esame in questa settimana o la prossima?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora è prevista la chiusura della mostra d'arte?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando si terrà la conferenza?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali riunioni ci sono martedì?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Fammi vedere i miei impegni del mese di marzo.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho qualche ricorrenza da ricordare?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è il mio prossimo turno di lavoro?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è spazio per un'attività in più oggi?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora ho la visita specialistica?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali sono le mie scadenze in arrivo?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi cosa succede dopo le 15:00.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Mostrami solo gli impegni universitari di questa settimana.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è un appuntamento con Luca in agenda?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando devo restituire il libro in biblioteca?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è l'ultima cosa che ho segnato?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora devo uscire per l'impegno di stasera?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho lezioni di sera?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Visualizza tutti i miei impegni medici.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Cosa ho pianificato per la giornata di festa?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è il mio giorno libero?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali sono gli orari delle mie attività ricorrenti?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se c'è un blocco di studio oggi.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora devo ritirare i bambini?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è un promemoria attivo per la prossima settimana?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Mostrami tutti i dettagli dell'incontro di domani.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è prevista la prossima pioggia?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dove devo andare dopo l'ufficio?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un evento di compleanno segnato?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali attività ho tra le 11:00 e le 13:00?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è stato un cambiamento nella pianificazione?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è l'ultima volta che ho avuto la riunione?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se c'è un impegno per la mia auto.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora è previsto il check-out dall'hotel?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è il mio orario di fine lezione?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un pranzo segnato per oggi?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Mostrami i viaggi che ho pianificato.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è un impegno per l'intera giornata?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando devo prendere i farmaci?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi le date importanti del prossimo trimestre.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali sono i miei obiettivi per questa settimana?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora devo chiamare l'ufficio?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Cosa ho in sospeso?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è l'ultima volta che ho aggiornato il file?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Fammi vedere le cose da fare per il progetto Z.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un appuntamento serale?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è la mia prossima scadenza di pagamento?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se c'è un promemoria per l'acqua.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora inizia la partita?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Cosa c'è in agenda tra un'ora?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Mostrami gli impegni che si ripetono.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è il mio prossimo giorno di riposo?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è l'indirizzo dell'appuntamento?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un impegno con la famiglia?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se ho un blocco di lavoro concentrato.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora si conclude la giornata?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è una nota speciale per l'evento di venerdì?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando devo uscire da casa per l'incontro?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Fammi vedere gli impegni non ancora completati.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è la durata dell'attività di domani?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho una chiamata di conferenza?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se c'è un allarme impostato.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora inizia il concerto?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Cosa devo preparare per la riunione?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Mostrami i miei viaggi in sospeso.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando devo consegnare il documento?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali sono le mie attività da remoto?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un promemoria per l'acquisto di qualcosa?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi cosa c'è prima di mezzogiorno.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora devo andare a letto?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è un impegno con il mio amico Luca?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando finisce il mio turno?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali sono gli eventi di beneficenza che ho segnato?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho impegni di sera tardi?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se c'è un evento cancellato.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora devo uscire per il cinema?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Cosa ho pianificato per il prossimo weekend?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Mostrami i miei impegni lavorativi.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è la festa?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali sono le attività non urgenti?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un incontro individuale?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi a che ora devo rientrare.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è un blocco per l'esercizio fisico?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando sono previste le vacanze scolastiche?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali sono i dettagli dell'incontro con il fornitore?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è qualcosa da fare dopo pranzo?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Fammi vedere gli eventi della prossima settimana a Roma.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se l'appuntamento è in mattinata o nel pomeriggio.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è il mio orario di arrivo a destinazione?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un promemoria per le medicine che devo prendere?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è il mio compleanno?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Mostrami gli impegni che richiedono un viaggio.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Cosa ho segnato per il prossimo giovedì?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi a che ora devo andare a letto stasera.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali sono gli eventi in calendario per il mio animale domestico?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è un impegno che devo fare prima di uscire?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando finisce la mia ricorrenza di pulizie?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali sono i blocchi di tempo che ho per lo studio?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se l'incontro con il professore è confermato.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora devo ritirare i referti?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un promemoria per la spesa da fare?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è la fine del mio abbonamento alla rivista?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Mostrami tutti i miei appuntamenti con l'estetista.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Cosa devo fare tra le 10:00 e le 12:00 di lunedì?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se c'è un evento programmato per il giorno di Natale.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è l'orario di inizio del mio corso di aggiornamento?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è un blocco di tempo per la lettura in agenda?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando devo pagare la rata del mutuo?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali sono le riunioni di allineamento?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se ho un impegno il 31 dicembre.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora devo prendere l'autobus?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un promemoria per il rinnovo di qualche licenza?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è la prossima festa segnata in calendario?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Mostrami gli impegni con il mio consulente.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Cosa ho segnato per il 15 del mese?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se l'incontro è stato spostato.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è il mio orario di pausa pranzo?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è un blocco per l'organizzazione personale?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è la data del mio prossimo volo?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali sono le attività che devo fare a casa?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se ho un appuntamento con il dentista.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora devo chiamare l'assicurazione?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un promemoria per l'esercizio fisico?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è il mio prossimo giorno di studio?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Mostrami tutti gli impegni del trimestre.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Cosa ho da fare tra poco?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se l'evento è in città o fuori.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è l'orario di fine del mio turno extra?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è un blocco di tempo per la revisione?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è la scadenza per la presentazione del progetto?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali sono le mie attività di volontariato?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se ho un promemoria per un regalo.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora devo iniziare a lavorare?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un impegno con il mio agente immobiliare?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è la mia prossima sessione di terapia?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Mostrami gli impegni che ho con la mia famiglia.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Cosa ho segnato per la sera?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se l'appuntamento richiede preparazione.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è l'orario del check-in del mio hotel?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è un blocco di tempo per la gestione delle finanze?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è la data di scadenza della mia assicurazione?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali sono i miei appuntamenti con il mio tutor?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se ho una riunione non pianificata.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora devo chiudere il computer?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un promemoria per la lettura del libro?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è il mio giorno di riposo completo?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Mostrami tutti gli impegni del calendario condiviso.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Cosa ho in programma per la mattina presto?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se c'è un evento che dura tutto il giorno.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è l'orario di inizio della mia lezione di guida?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è un blocco di tempo per la creatività?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è la scadenza per l'invio della domanda?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali sono le mie attività da completare in ufficio?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se ho un promemoria per una commissione.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora devo iniziare a studiare?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un impegno con il mio personal trainer?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è la mia prossima vacanza?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Mostrami gli impegni relativi al mio hobby.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Cosa ho segnato per il 20 del mese?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se l'evento è stato confermato.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è l'orario di inizio del mio allenamento?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è un blocco di tempo per la pianificazione?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è la data di inizio del mio corso?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali sono le mie attività da fare fuori casa?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se ho un appuntamento con il mio avvocato.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora devo essere al matrimonio?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un promemoria per l'acquisto di biglietti?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è il mio prossimo appuntamento con i bambini?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Mostrami tutti gli impegni del fine anno.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Cosa ho in programma per il pomeriggio tardo?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se c'è un evento che ho dimenticato.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è l'orario di fine del mio blocco di studio?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è un blocco di tempo per le chiamate?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando devo portare fuori il cane?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Cosa c'è in agenda tra le 9 e le 10?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è il luogo della riunione del team?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un appuntamento in clinica oggi?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Fammi vedere le date delle mie lezioni.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando devo restituire il libro prestato?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è un promemoria per il progetto di lavoro?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "A che ora inizia il mio turno di lavoro?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi gli impegni non lavorativi che ho.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è la durata della pausa pranzo?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un impegno con il commercialista?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando devo fare benzina alla macchina?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Cosa ho segnato per il prossimo mese?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se l'evento è ricorrente.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è l'orario di apertura del museo?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è un blocco per l'attività fisica?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è la festa dei miei genitori?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali sono i dettagli del mio volo di ritorno?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho una videochiamata con il capo?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi cosa c'è in programma per le 14:00.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è l'ultima scadenza della settimana?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è un appuntamento con l'estetista in vista?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando devo aggiornare il mio sistema operativo?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali sono le riunioni non obbligatorie?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un impegno per il mio hobby stasera?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi a che ora devo essere al colloquio.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è l'orario di fine della conferenza?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è un promemoria per l'acquisto dei regali?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è il mio prossimo giorno di lezione?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali attività ho segnato che durano più di un'ora?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un appuntamento per il rinnovo della carta?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se ho un impegno a lungo termine.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è l'indirizzo del mio prossimo appuntamento?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è un blocco per la revisione del budget?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è l'ultima volta che ho avuto il tagliando?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali sono gli eventi che ho saltato?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un promemoria per la lettura?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se l'incontro è stato anticipato.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è l'orario di chiusura del negozio?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Cosa c'è in agenda tra un paio d'ore?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando devo chiamare il tecnico?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali sono le mie attività di pianificazione?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un appuntamento con il veterinario?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se l'impegno è di mattina.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è l'orario di inizio della mia giornata libera?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "C'è un blocco per le attività creative?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quando è la data del mio prossimo esame?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Quali sono gli eventi segnati come importanti?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Ho un promemoria per la pulizia della casa?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Dimmi se l'evento ha una durata di tre ore.",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Qual è l'orario del mio turno in palestra?",
+        "intent": "INTERROGA_AGENDA"
+    },
+    {
+        "text": "Vorrei cancellare la visita medica di mercoledì pomeriggio.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina l'appuntamento con il commercialista la prossima settimana.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli dal calendario la riunione di giovedì mattina alle 9.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla l'impegno serale che avevo segnato per sabato.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi la lezione di prova della settimana scorsa.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non serve più il promemoria per l'acquisto del libro di testo.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Dovrei rimuovere l'escursione di sabato prossimo.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Cancella tutte le voci relative al progetto Alpha.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non considerare più l'incontro con il fornitore di martedì.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Per favore, rimuovi l'evento che ho messo oggi alle 11.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non ho più bisogno del promemoria di domani mattina.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "L'appuntamento è saltato, quindi eliminalo dalla lista.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Disattiva la ricorrenza del corso di inglese.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non andare avanti con la prenotazione del volo.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non ricordarmi più di quella cosa ogni mese.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei togliere la cena fuori programma di ieri.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Dimentica l'esame che avevo messo per febbraio.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Cancella l'intera giornata di impegni di martedì.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non è necessario tenere traccia dell'evento Beta.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Per favore, non includere più l'evento del 5 Gennaio.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi l'allarme che suona alle 6:30.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla l'iscrizione al webinar di domani.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina la scadenza del 10/11.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli il promemoria di compleanno.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non ho più il colloquio, puoi cancellarlo?",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi la mia attività ricreativa settimanale.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei cancellare la visita di controllo.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la pianificazione del progetto.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina l'incontro con i partner.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non mi serve più il blocco per lo sport.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi l'evento chiamato 'Manutenzione'.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Cancella l'appuntamento con il mio amico Davide.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli la voce 'Preparazione esame'.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la cena fuori.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina l'impegno per l'intera giornata.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi la lezione serale del giovedì.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non è più necessario il promemoria del viaggio.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei cancellare l'evento ricorrente.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli il check-up annuale.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la riunione con la direzione.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina la mia attività di scrittura.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi l'incontro delle 13:00.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Cancella il blocco di studio del pomeriggio.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non voglio più il promemoria per la sveglia.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli l'appuntamento con la mia terapista.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla l'uscita con i colleghi.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina l'evento del 31 Dicembre.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi la data per l'esame finale.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei cancellare l'impegno di consegna.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli l'appuntamento con la scuola.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la mia prenotazione al museo.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina il promemoria per il pagamento.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi l'evento che ho pianificato per il prossimo anno.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Cancella l'attività di sabato mattina.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non è necessario l'allarme per la partenza.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli il blocco di tempo per le faccende.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la visita dal veterinario.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina il check-in settimanale.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi l'appuntamento di lavoro con il fornitore X.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei cancellare l'orario di ricevimento.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli l'impegno di martedì mattina.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la sessione di allenamento.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina la chiamata con il reparto IT.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi il promemoria per l'acqua da bere.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Cancella la cena di gala.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non considerare l'evento sportivo.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli l'attività di lettura.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la ricorrenza mensile.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina il promemoria per la posta.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi il blocco per la pausa pranzo.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei cancellare la visita specialistica.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli l'incontro di benvenuto.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla il mio giorno di ferie.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina l'attività del 1° del mese.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi il promemoria per il progetto di gruppo.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Cancella la mia iscrizione al corso.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non mi serve più l'allarme del tramonto.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli la data di scadenza del documento.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la cena di Capodanno.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina il blocco di tempo per la scrittura creativa.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi l'appuntamento di controllo della casa.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei cancellare l'impegno con la palestra.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli il promemoria per la benzina.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la ricorrenza del giovedì.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina il mio orario flessibile.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi l'evento che si ripete ogni settimana.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Cancella la sessione fotografica.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non ho più bisogno del promemoria di ricarica.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli l'appuntamento dal dentista che ho preso.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla l'incontro del team alle 10:00.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina la consegna dei compiti.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi il blocco di tempo personale.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei cancellare l'impegno con l'idraulico.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli la voce 'Pianificazione Viaggio'.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la mia partecipazione all'evento.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina il promemoria di buon compleanno.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi l'attività pomeridiana.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei eliminare la riunione del consiglio.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli il blocco per la sessione di coding.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla l'incontro con il mio agente.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina il mio turno di notte.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi il promemoria per la revisione del budget.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Cancella la visita al museo di domani.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non considerare l'appuntamento con la banca.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli l'attività di organizzazione del garage.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la ricorrenza della lezione di musica.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina il promemoria per l'iscrizione.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi il blocco per la preparazione della cena.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei cancellare la seduta di fisioterapia.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli l'appuntamento con il nutrizionista.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la chiamata importante alle 11.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina la scadenza per la consegna del report.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi il promemoria per il compleanno di mio cugino.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Cancella l'intera settimana di impegni.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non è più necessario il controllo del pc.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli la data del matrimonio di mia sorella.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la riunione di team building.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina l'appuntamento con l'ortopedico.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi il promemoria per il cambio dell'ora.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei cancellare il mio turno di guardia.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli il blocco di tempo per la meditazione.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla l'uscita con il cane.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina il mio orario di rientro.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi il promemoria per la spesa del weekend.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Cancella la ricorrenza della ginnastica.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non voglio più l'allarme del mattino.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli l'impegno per il prelievo del sangue.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla l'incontro con l'assicurazione.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina la data per il ritiro dei referti.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi il promemoria per l'acquisto dei mobili.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei cancellare la sessione di studio intensivo.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli l'appuntamento per il colloquio.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la festa di pensionamento.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina il blocco di tempo per il mio hobby.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi l'evento che si svolge a Londra.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Cancella l'attività di follow-up.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non mi serve più il promemoria per il passaporto.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli l'incontro con il consulente.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la visita medica generale.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina il promemoria per la dichiarazione dei redditi.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi l'appuntamento con il meccanico.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei cancellare la seduta di massaggio.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli l'incontro per la risoluzione del problema.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la ricorrenza per lo studio delle lingue.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina il promemoria per prenotare il tavolo.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi il mio turno di volontariato.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Cancella l'appuntamento con il cardiologo.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non considerare l'evento del festival musicale.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli l'impegno con l'editore.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la sessione di pratica musicale.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina il promemoria per il rinnovo della carta.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi l'attività del giorno del trasloco.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei cancellare la sessione di ripasso per l'interrogazione.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli l'appuntamento per la valutazione del performance.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla l'incontro con i genitori degli alunni.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina l'attività di revisione del sito web.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi il promemoria per l'acquisto di materiale scolastico.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Cancella la ricorrenza per l'allenamento in bici.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non mi serve più il blocco di tempo per la contabilità.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli il promemoria per l'olio della macchina.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla l'appuntamento con il designer.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina il mio turno di spazzamento strade.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi l'evento della cerimonia di matrimonio.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei cancellare la teleconferenza internazionale.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli il promemoria per la scadenza della licenza.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la videochiamata con il potenziale cliente.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina la sessione di rilettura delle bozze.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi l'incontro con la famiglia per l'estate.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Cancella il promemoria per l'abbonamento alla palestra.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non è più necessario il blocco di tempo per la scrittura creativa.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli il mio turno in biblioteca.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla il mio appuntamento con l'idraulico.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina l'evento del ricevimento del pacco importante.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi il promemoria per l'aggiornamento del CV.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei cancellare l'incontro con il mio superiore.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli l'appuntamento con l'ufficio anagrafe.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la sessione di allenamento con il personal trainer.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina la ricorrenza bisettimanale per la piscina.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi il check-in con il cliente principale.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Cancella l'uscita al parco con il mio cane.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non considerare la visita guidata al castello.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli il promemoria per il cambio dell'armadio.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la serata pizza con i vicini.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina l'incontro con l'amministratore di condominio.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi il promemoria per la dichiarazione dei redditi.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei cancellare il mio turno di volontariato.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli l'incontro con il mio agente assicurativo.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla il giorno dedicato agli hobby.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina la fine del mio periodo di prova.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi il promemoria per l'uso dei farmaci.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Cancella il mio orario di colazione.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non voglio più il promemoria per l'iscrizione all'università.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli la data per il prelievo del sangue.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla il check-in sui progressi personali.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina la seduta di agopuntura.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi l'incontro per la revisione del contratto.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei cancellare la ricorrenza per la lettura di articoli.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli l'impegno con il commercialista per la contabilità.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la riunione con gli azionisti.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina la sessione di studio intensivo.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi il promemoria per il ritiro del passaporto.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Cancella la gita fuori porta.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Non considerare l'uscita di gruppo.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli la sessione di pratica musicale.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla l'appuntamento con il cardiologo.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina la scadenza del pagamento delle tasse.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi il blocco di tempo per la gestione delle email.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Vorrei cancellare la visita medica generale.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Togli l'appuntamento con il mio mentore.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Annulla la ricorrenza per la cura delle piante.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Elimina la sessione di pulizia del disco rigido.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Rimuovi il promemoria per la spesa al supermercato.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Cancella l'orario di ricevimento del professore.",
+        "intent": "CANCELLA_EVENTO_AGENDA"
+    },
+    {
+        "text": "Qual è la capitale dell'Australia e quanti abitanti ha?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Scrivimi una email formale per il mio capo, chiedendo un aumento.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Che tempo farà domani mattina a Milano e la sera?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Per favore, cerca su internet le recensioni del nuovo film di fantascienza.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Raccontami una barzelletta sul mondo della finanza.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Imposta un timer per 20 minuti di cottura della pasta.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Come si cucina la pasta alla carbonara in modo tradizionale?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il significato della parola 'ubiquitario' nel contesto scientifico?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Metti la mia playlist preferita su Spotify e alza il volume.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Potresti tradurre questa intera frase in spagnolo, per favore?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Quanto dista in chilometri Roma da Napoli in autostrada?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dovrei comprare delle nuove cuffie wireless per il lavoro.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Apri l'applicazione della galleria fotografica e mostrami le ultime.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "C'è traffico sulla tangenziale in questo momento, e quanto ci vuole per attraversarla?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Fammi vedere le ultime notizie sportive riguardanti il calcio.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Ricordami di comprare il latte quando vado a casa, non è un impegno.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il numero di telefono dell'idraulico di fiducia che ho usato l'ultima volta?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Potresti mandarmi la posizione attuale del ristorante?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Spegniti tra cinque minuti esattamente.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Invia un messaggio a Luca che sono in ritardo per la cena.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Chi è stato il primo presidente degli Stati Uniti?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Trova la definizione di 'intelligenza artificiale'.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Accendi le luci in soggiorno.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Riproduci l'ultimo album dei Queen.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il tasso di cambio euro/dollaro oggi?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dove posso trovare un buon ristorante italiano in zona?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi l'ora esatta in questo momento.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Crea una lista della spesa con pane, latte e uova.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Come si forma un buco nero nello spazio?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Prenota un tavolo per quattro persone stasera.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Mandami una notifica quando il prezzo del titolo scende.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Canta una canzone per me, per favore.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la formula chimica dell'acqua?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Imposta la temperatura a 21 gradi.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Quanto è alta la Torre Eiffel?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Voglio leggere la sezione cultura del giornale.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Chiama subito il numero di emergenza.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Crea un nuovo documento di testo.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Quali sono le tendenze della moda per la primavera?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Metti il telefono in modalità silenziosa.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Raccontami la trama del film 'Inception'.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Naviga verso casa mia.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la data di nascita di Leonardo da Vinci?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Fai una ricerca su Google per 'ricette vegane facili'.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la canzone più ascoltata del momento?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Quanto tempo ci vuole per andare a piedi alla stazione?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Controlla il mio saldo bancario.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Invia un'immagine divertente a mia sorella.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Spiegami la teoria della relatività in termini semplici.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Perché le foglie cambiano colore in autunno?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Non sono sicuro di come funziona questo dispositivo.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "A che ora chiude il supermercato oggi?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Mostrami i meme più popolari di questa settimana.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi una curiosità sul pianeta Marte.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Fammi un riassunto della guerra fredda.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Quali sono gli ingredienti per un mojito?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Accendi la televisione sul canale 5.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Scrivi un poema su un gatto.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Quanto si guadagna come ingegnere software?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il codice postale di Roma?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Mostrami una foto di una balena azzurra.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Cerca i voli più economici per Barcellona.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Perché il cielo è blu?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Risolvi l'equazione $x^2 + 2x + 1 = 0$.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Disegna un cerchio rosso su uno sfondo verde.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Registra l'audio di questa conversazione.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Fammi un quiz di cultura generale.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è l'aeroporto più vicino a me?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Traduzione per 'buonasera' in giapponese.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Come si installa un software?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi il punteggio della partita di ieri.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il piatto tipico della Sicilia?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Crea una password sicura per me.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Vorrei acquistare un nuovo libro.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Controlla lo stato della mia spedizione.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la distanza dalla Luna alla Terra?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Mostrami le ultime foto dei miei cani.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Manda un fax al mio ufficio.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Quanto tempo impiega la luce a viaggiare dal Sole?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi chi è l'autore del romanzo 'I Promessi Sposi'.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il numero civico dell'indirizzo?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Trova un video su YouTube che spieghi la fisica quantistica.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Crea un nuovo contatto con il nome di Giovanni Rossi.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è l'animale più veloce del mondo?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Spegnere la connessione Bluetooth.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Quanto è grande l'oceano Pacifico?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Mandami la ricetta della torta di mele.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Cerca i ristoranti aperti adesso vicino a me.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il monte più alto d'Italia?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Come si fa a cambiare lo sfondo del telefono?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi una frase motivazionale per la giornata.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la formula per calcolare l'area del cerchio?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Voglio vedere il trailer del film in uscita.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Chiama mia moglie sul telefono fisso.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Crea un promemoria generico per fare esercizio.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la band più famosa degli anni '80?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Scatta una foto usando la fotocamera posteriore.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il costo medio della vita in Canada?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi una poesia di Pablo Neruda.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è l'orario di apertura della biblioteca?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Cerca un hotel economico per questo weekend.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Metti la musica soft in riproduzione.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Fammi un riassunto del libro che ho letto l'anno scorso.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la distanza media tra i pianeti?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Imposta la sveglia per le 7 del mattino.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Quali sono le proprietà del magnesio?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Devo riparare il mio computer portatile.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Metti il navigatore per tornare a casa.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è l'origine del termine 'algoritmo'?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Manda un messaggio vocale a mio fratello.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Voglio vedere il meteo dei prossimi tre giorni.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Come si fa a cambiare una gomma bucata?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il significato del logo aziendale?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Crea un sondaggio per il team.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi il risultato della partita di basket.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Spiegami la fotosintesi clorofilliana.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Trova la definizione di 'blockchain'.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il codice di avviamento postale di Milano?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Disattiva il Wi-Fi.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Cerca informazioni sul prossimo evento sportivo.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il numero di telefono dell'ospedale più vicino?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Voglio sapere l'orario di apertura della posta.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Come si cuoce il riso alla perfezione?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la data di fondazione di Roma?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Metti un promemoria per comprare il biglietto del treno.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Fai una sintesi delle ultime notizie economiche.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la differenza tra HTML e CSS?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Trova il prezzo medio di un appartamento in centro.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Crea un nuovo album fotografico.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la città più popolosa del mondo?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi una frase in latino.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Spiega cos'è l'energia rinnovabile.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Cerca la migliore offerta per una televisione 4K.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il colore complementare del blu?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Invia una nota vocale al mio contatto preferito.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il libro più venduto di quest'anno?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è l'altezza media di un uomo italiano?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Apri l'applicazione della calcolatrice.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Fammi vedere le foto del mio ultimo viaggio.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi un fatto storico casuale.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Quanto tempo ci vuole per ricaricare la batteria?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è l'ultima scoperta scientifica?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Traduzione per 'casa dolce casa' in inglese.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Come si fa un nodo alla cravatta?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il nome scientifico del cane?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Cerca i risultati delle elezioni.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Imposta un limite di tempo per l'uso dell'app.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la ricetta tradizionale del tiramisù?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi chi ha vinto l'ultima gara di Formula 1.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il film che ha vinto più Oscar?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Quanto costa un caffè in centro a Padova?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Mostrami la mappa del quartiere.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Crea una cartella sul desktop.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è l'autore di 'Guerra e Pace'?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la distanza tra Terra e Marte?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Attiva la modalità aereo.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Voglio comprare un biglietto per il teatro.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il numero di serie del mio telefono?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Cerca le previsioni del traffico per le 8 del mattino.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi una curiosità sul corpo umano.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il brano più popolare di Beethoven?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Fai una foto al mio cane.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è l'ultimo videogioco uscito?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Cerca i migliori ristoranti vegetariani.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la differenza tra clima e tempo atmosferico?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi una citazione famosa di Albert Einstein.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è l'elemento chimico più abbondante nell'universo?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il nome del tuo creatore?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Fai una chiamata a mia madre.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Voglio sapere cosa significa la parola 'efemero'.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il simbolo chimico dell'oro?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Cerca un tutorial su come cucinare il pesce.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi la data di Pasqua dell'anno prossimo.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il più grande deserto del mondo?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il nome del fiume che attraversa Firenze?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Manda un messaggio su WhatsApp a mia sorella.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Cerca il significato del sogno che ho fatto stanotte.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la popolazione attuale del Giappone?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Crea una presentazione sul progetto.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il titolo del mio ultimo file salvato?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi un indovinello divertente.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la temperatura attuale della stanza?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Accendi la lampada da tavolo.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la squadra vincitrice della Champions League?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Metti il promemoria per dare da mangiare al gatto.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è l'età media degli italiani?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Cerca una farmacia di turno in zona.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la capitale dello stato del Texas?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi l'orario di apertura del mio ufficio postale.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la mia canzone preferita?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è l'ultimo libro di narrativa che ho letto?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Fai una recensione del nuovo ristorante.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la distanza del mio luogo di lavoro da casa?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la valuta ufficiale della Svizzera?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Cerca un hotel con piscina vicino al mare.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi la password del Wi-Fi.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è l'ultimo film che ho visto al cinema?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il nome dell'attrice protagonista?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Manda una richiesta di ferie al mio responsabile.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la posizione della stella polare?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il codice del mio cancello automatico?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Crea un nuovo evento su Facebook.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la migliore macchina fotografica del 2024?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi il nome del mio vicino di casa.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il costo del parcheggio in centro?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la canzone che non riesco a togliermi dalla testa?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Trova la mia chiave di casa persa.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la marca del mio aspirapolvere?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi una curiosità sul Giappone.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il nome del personaggio del videogioco?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la mia taglia di scarpe?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Metti la modalità non disturbare per un'ora.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la squadra che tifo?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi cosa ha detto il telegiornale stasera.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il mio indirizzo email principale?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il codice IBAN del mio conto corrente?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Cerca il prezzo del biglietto aereo per New York.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il mio modello di telefono?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi come si chiama il mio gatto.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la composizione chimica del sale da cucina?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il titolo del mio ultimo articolo scritto?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Fai un riassunto della trama della serie TV.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la distanza tra la mia città e Parigi?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il mio numero di matricola universitaria?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Cerca le ultime offerte di lavoro.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi se ho ricevuto nuove email importanti.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il mio cibo preferito?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la ricetta per fare i biscotti?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il nome del mio primo animale domestico?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il mio colore preferito?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il mio sport preferito?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la posizione del sole in questo momento?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la canzone che ho in testa?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il giorno della settimana?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Come posso fare un backup dei miei dati?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il prezzo del Bitcoin oggi?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Dimmi una curiosità sulla storia romana.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è l'ultimo messaggio che ho ricevuto?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il numero di calorie in una mela?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Imposta un promemoria generico per la salute.",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è l'azienda produttrice del mio telefono?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il nome del film che ho visto la settimana scorsa?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il miglior modo per imparare una lingua?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il costo di un volo per la Sardegna?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la temperatura dell'acqua del mare?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il numero di telefono del mio datore di lavoro?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il mio indirizzo di casa attuale?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il mio modello di auto?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la capitale del Portogallo?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il libro che mi hai consigliato?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la password del mio account?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il tasso di interesse attuale?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la data di scadenza della mia patente?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la mia altezza in centimetri?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la distanza percorsa in bicicletta?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il codice di sblocco del telefono?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la ricetta per il pane fatto in casa?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il mio segno zodiacale?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il titolo del mio ultimo progetto?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il nome del mio cane?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il tempo di consegna per la pizza?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il numero della mia carta fedeltà?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è l'ultimo messaggio che ho inviato?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è l'ultimo aggiornamento del software?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il mio luogo di nascita?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il nome del mio amico più caro?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il mio numero di previdenza sociale?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il costo di un biglietto del treno?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è l'ultimo messaggio vocale ricevuto?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la data di oggi in formato esteso?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il mio numero di conto in banca?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il mio lavoro attuale?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il mio film preferito?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la mia serie TV preferita?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il mio colore preferito per i vestiti?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è la mia squadra del cuore?",
+        "intent": "ALTRO"
+    },
+    {
+        "text": "Qual è il mio hobby principale?",
+        "intent": "ALTRO"
+    },
+    { "text": "Dimmi qual è la capitale del Madagascar.", "intent": "ALTRO" },
+    { "text": "Dimmi quanta batteria rimane nel mio telefono.", "intent": "ALTRO" },
+    { "text": "Dimmi cosa significa esattamente il termine 'resilienza'.", "intent": "ALTRO" },
+    { "text": "Dimmi se domani pioverà a Londra.", "intent": "ALTRO" },
+    { "text": "Dimmi chi è l'autore del quadro 'La persistenza della memoria'.", "intent": "ALTRO" },
+    { "text": "Dimmi qual è il punto più profondo dell'oceano.", "intent": "ALTRO" },
+    { "text": "Dimmi come si prepara un perfetto Gin Tonic.", "intent": "ALTRO" },
+    { "text": "Dimmi a che ora tramonta il sole oggi.", "intent": "ALTRO" },
+    { "text": "Dimmi se il Bluetooth è attivo in questo momento.", "intent": "ALTRO" },
+    { "text": "Dimmi qual è il numero atomico dell'oro.", "intent": "ALTRO" },
+    { "text": "Dimmi quanto dista la Terra dal Sole in chilometri.", "intent": "ALTRO" },
+    { "text": "Dimmi chi ha vinto l'Oscar come miglior film l'anno scorso.", "intent": "ALTRO" },
+    { "text": "Dimmi qual è il miglior ristorante di sushi in città.", "intent": "ALTRO" },
+    { "text": "Dimmi come si dice 'buona fortuna' in tedesco.", "intent": "ALTRO" },
+    { "text": "Dimmi qual è la velocità della luce nel vuoto.", "intent": "ALTRO" },
+    { "text": "Dimmi perché il cielo diventa rosso al tramonto.", "intent": "ALTRO" },
+    { "text": "Dimmi chi è l'attuale presidente del consiglio in Italia.", "intent": "ALTRO" },
+    { "text": "Dimmi qual è la ricetta della pasta all'amatriciana.", "intent": "ALTRO" },
+    { "text": "Dimmi se ci sono notizie dell'ultima ora sulla politica.", "intent": "ALTRO" },
+    { "text": "Dimmi quanti abitanti ha la città di Tokyo.", "intent": "ALTRO" },
+    { "text": "Dimmi qual è il fiume più lungo del mondo.", "intent": "ALTRO" },
+    { "text": "Dimmi chi è il mio attore preferito, se lo ricordi.", "intent": "ALTRO" },
+    { "text": "Dimmi se ho connessione internet stabile.", "intent": "ALTRO" },
+    { "text": "Dimmi qual è la temperatura ideale per servire il vino rosso.", "intent": "ALTRO" },
+    { "text": "Dimmi come si scrive correttamente la parola 'accelerazione'.", "intent": "ALTRO" },
+    { "text": "Dimmi un sinonimo ricercato per la parola 'felicità'.", "intent": "ALTRO" },
+    { "text": "Dimmi chi è stato il primo uomo a camminare sulla Luna.", "intent": "ALTRO" },
+    { "text": "Dimmi qual è il prefisso internazionale per la Francia.", "intent": "ALTRO" },
+    { "text": "Dimmi se il mio account email è protetto da password sicura.", "intent": "ALTRO" },
+    { "text": "Dimmi qual è il fuso orario di New York rispetto a Roma.", "intent": "ALTRO" },
+    { "text": "Dimmi come si chiama il cucciolo della balena.", "intent": "ALTRO" },
+    { "text": "Dimmi un proverbio popolare sul mese di marzo.", "intent": "ALTRO" },
+    { "text": "Dimmi qual è la canzone più famosa dei Pink Floyd.", "intent": "ALTRO" },
+    { "text": "Dimmi se ci sono farmacie aperte ora vicino alla mia posizione.", "intent": "ALTRO" },
+    { "text": "Dimmi chi ha scoperto la penicillina.", "intent": "ALTRO" },
+    { "text": "Dimmi qual è la densità dell'acqua a temperatura ambiente.", "intent": "ALTRO" },
+    { "text": "Dimmi se è meglio usare l'olio d'oliva o di semi per friggere.", "intent": "ALTRO" },
+    { "text": "Dimmi come si riconosce un diamante vero da uno falso.", "intent": "ALTRO" },
+    { "text": "Dimmi qual è il punteggio attuale della partita di tennis.", "intent": "ALTRO" },
+    { "text": "Dimmi chi sono i componenti della band Måneskin.", "intent": "ALTRO" },
+    { "text": "Dimmi qual è il valore del pi greco fino alla quinta cifra decimale.", "intent": "ALTRO" },
+    { "text": "Dimmi se esiste un modo per pulire le scarpe di camoscio.", "intent": "ALTRO" },
+    { "text": "Dimmi qual è il significato del nome Alessandro.", "intent": "ALTRO" },
+    { "text": "Dimmi chi è il capocannoniere della Serie A.", "intent": "ALTRO" },
+    { "text": "Sapresti dirmi quanto dura il volo da Parigi a New York?", "intent": "ALTRO" },
+    { "text": "Cerca su Google la trama dell'ultimo film di Christopher Nolan.", "intent": "ALTRO" },
+    { "text": "Spiegami come se avessi cinque anni cos'è l'inflazione.", "intent": "ALTRO" },
+    { "text": "Qual è la temperatura di ebollizione dell'acqua in alta montagna?", "intent": "ALTRO" },
+    { "text": "Vorrei sapere chi ha vinto il festival di Sanremo nel 1990.", "intent": "ALTRO" },
+    { "text": "Mostrami una foto della costellazione di Orione.", "intent": "ALTRO" },
+    { "text": "Dimmi se è vero che i tori si arrabbiano con il colore rosso.", "intent": "ALTRO" },
+    { "text": "Traducimi la parola 'tramonto' in svedese, per favore.", "intent": "ALTRO" },
+    { "text": "Quante calorie ci sono in un piatto di pasta alla norma?", "intent": "ALTRO" },
+    { "text": "Qual è il significato simbolico del fiore di loto?", "intent": "ALTRO" },
+    { "text": "Dimmi come si chiama il processo che fa brillare le lucciole.", "intent": "ALTRO" },
+    { "text": "Chi è considerato il padre della filosofia moderna?", "intent": "ALTRO" },
+    { "text": "C'è molta differenza di pressione oggi rispetto a ieri?", "intent": "ALTRO" },
+    { "text": "Fammi sentire un breve estratto della Quinta Sinfonia di Beethoven.", "intent": "ALTRO" },
+    { "text": "Qual è l'indirizzo della Casa Bianca a Washington?", "intent": "ALTRO" },
+    { "text": "Sapresti elencarmi i sette colli di Roma?", "intent": "ALTRO" },
+    { "text": "Dimmi quanta memoria RAM sta consumando il sistema in questo momento.", "intent": "ALTRO" },
+    { "text": "Puoi trovarmi una citazione famosa sulla libertà?", "intent": "ALTRO" },
+    { "text": "Qual è la profondità media del Mar Mediterraneo?", "intent": "ALTRO" },
+    { "text": "Cerca i risultati delle estrazioni del lotto di stasera.", "intent": "ALTRO" },
+    { "text": "Dimmi come si dice 'grazie' in almeno cinque lingue diverse.", "intent": "ALTRO" },
+    { "text": "Quali sono gli ingredienti principali per fare il pane azzimo?", "intent": "ALTRO" },
+    { "text": "Spiegami brevemente come funziona una turbina eolica.", "intent": "ALTRO" },
+    { "text": "Chi è l'attuale primatista mondiale del salto in alto?", "intent": "ALTRO" },
+    { "text": "Dimmi se il mio quartiere è considerato una zona sicura.", "intent": "ALTRO" },
+    { "text": "A che ora sorge la luna questa notte?", "intent": "ALTRO" },
+    { "text": "Qual è la moneta corrente in Sudafrica?", "intent": "ALTRO" },
+    { "text": "Trova il nome scientifico della pianta nota come 'Lingua di suocera'.", "intent": "ALTRO" },
+    { "text": "Dimmi se ci sono stati terremoti rilevanti nelle ultime 24 ore.", "intent": "ALTRO" },
+    { "text": "Qual è la differenza tra un astronave e una sonda spaziale?", "intent": "ALTRO" },
+    { "text": "Vorrei conoscere la storia della costruzione del Colosseo.", "intent": "ALTRO" },
+    { "text": "Qual è la velocità massima che può raggiungere un ghepardo?", "intent": "ALTRO" },
+    { "text": "Dimmi qual è il libro più lungo mai scritto al mondo.", "intent": "ALTRO" },
+    { "text": "Sapresti dirmi come si chiama l'attuale Papa?", "intent": "ALTRO" },
+    { "text": "Cerca la definizione giuridica di 'usucapione'.", "intent": "ALTRO" },
+    { "text": "Qual è la distanza tra la terra e il centro della galassia?", "intent": "ALTRO" },
+    { "text": "Dimmi se la batteria del mio smartwatch è carica.", "intent": "ALTRO" },
+    { "text": "Quante volte ha vinto l'Italia il mondiale di calcio?", "intent": "ALTRO" },
+    { "text": "Qual è il pH ideale per la pelle del viso?", "intent": "ALTRO" },
+    { "text": "Spiegami la leggenda della fondazione di Venezia.", "intent": "ALTRO" },
+    { "text": "Dimmi se posso piantare i pomodori in questo periodo dell'anno.", "intent": "ALTRO" },
+    { "text": "Qual è l'opera teatrale più famosa di William Shakespeare?", "intent": "ALTRO" },
+    { "text": "Fammi un riassunto dei principali eventi della Rivoluzione Francese.", "intent": "ALTRO" },
+    { "text": "Dimmi come si chiamava il cavallo di Alessandro Magno.", "intent": "ALTRO" },
+    { "text": "Qual è la densità dell'aria al livello del mare?", "intent": "ALTRO" },
+    { "text": "Sapresti dirmi se esiste un antidoto per il morso del cobra?", "intent": "ALTRO" },
+    { "text": "Cerca i prezzi medi degli affitti a Berlino nel 2024.", "intent": "ALTRO" },
+    { "text": "Qual è la formula chimica del metano?", "intent": "ALTRO" },
+    { "text": "Dimmi se il mio indirizzo IP è pubblico o privato.", "intent": "ALTRO" },
+    { "text": "Qual è l'animale che vive più a lungo in assoluto?", "intent": "ALTRO" },
+    { "text": "Spiegami il funzionamento base di una macchina fotografica reflex.", "intent": "ALTRO" },
+    { "text": "Quali sono le proprietà benefiche dello zenzero?", "intent": "ALTRO" },
+    { "text": "Dimmi chi ha scritto la colonna sonora di 'Interstellar'.", "intent": "ALTRO" },
+    { "text": "Qual è il prefisso telefonico per chiamare in Giappone?", "intent": "ALTRO" },
+    { "text": "Cerca un tutorial su come fare un aeroplanino di carta perfetto.", "intent": "ALTRO" },
+    { "text": "Dimmi se le formiche dormono mai durante il giorno.", "intent": "ALTRO" },
+    { "text": "Qual è l'origine del nome della città di Milano?", "intent": "ALTRO" },
+    { "text": "Sapresti elencarmi i gas che compongono l'atmosfera?", "intent": "ALTRO" },
+    { "text": "Qual è il record di permanenza nello spazio di un essere umano?", "intent": "ALTRO" },
+    { "text": "Dimmi come si calcola l'indice di massa corporea.", "intent": "ALTRO" },
+    { "text": "Qual è la differenza tra un pianeta roccioso e uno gassoso?", "intent": "ALTRO" },
+    { "text": "Trova la data esatta della caduta del muro di Berlino.", "intent": "ALTRO" },
+    { "text": "Dimmi se è vero che le balene cantano per comunicare.", "intent": "ALTRO" },
+    { "text": "Qual è la lingua ufficiale parlata in Brasile?", "intent": "ALTRO" },
+    { "text": "Spiegami il paradosso del gatto di Schrödinger.", "intent": "ALTRO" },
+    { "text": "Dimmi chi è l'inventore del World Wide Web.", "intent": "ALTRO" },
+    { "text": "Qual è la composizione del nucleo terrestre?", "intent": "ALTRO" },
+    { "text": "C'è traffico intenso sulla A1 in questo momento?", "intent": "ALTRO" },
+    { "text": "Sapresti dirmi qual è l'osso più piccolo del corpo umano?", "intent": "ALTRO" },
+    { "text": "Qual è il titolo del primo libro della saga di Harry Potter?", "intent": "ALTRO" },
+    { "text": "Dimmi come si chiama la nota musicale sopra il Sol.", "intent": "ALTRO" },
+    { "text": "Qual è la temperatura media sulla superficie del Sole?", "intent": "ALTRO" },
+    { "text": "Cerca le proprietà nutrizionali dei semi di chia.", "intent": "ALTRO" },
+    { "text": "Dimmi se il mio microfono è mutato o attivo.", "intent": "ALTRO" },
+    { "text": "Qual è il monte più alto dell'Africa?", "intent": "ALTRO" },
+    { "text": "Sapresti dirmi chi ha dipinto 'Urlo'?", "intent": "ALTRO" },
+    { "text": "Qual è il valore nutrizionale di un uovo di gallina?", "intent": "ALTRO" },
+    { "text": "Dimmi se esistono pesci che possono volare.", "intent": "ALTRO" },
+    { "text": "Qual è il diametro della luna espresso in metri?", "intent": "ALTRO" },
+    { "text": "Spiegami come si ottiene il colore viola mescolando le tempere.", "intent": "ALTRO" },
+    { "text": "Dimmi chi è l'attuale campione del mondo di scacchi.", "intent": "ALTRO" },
+    { "text": "Qual è la distanza stradale tra Napoli e Bari?", "intent": "ALTRO" },
+    { "text": "Cerca la storia della nascita del marchio Apple.", "intent": "ALTRO" },
+    { "text": "Dimmi se la caffeina ha effetti sulla pressione sanguigna.", "intent": "ALTRO" },
+    { "text": "Qual è il punto più alto raggiunto da un uccello in volo?", "intent": "ALTRO" },
+    { "text": "Sapresti dirmi come si chiama il vento che soffia da Nord-Est?", "intent": "ALTRO" },
+    { "text": "Qual è la funzione del DNA nelle cellule?", "intent": "ALTRO" },
+    { "text": "Dimmi se è possibile vedere i satelliti Starlink a occhio nudo.", "intent": "ALTRO" },
+    { "text": "Qual è il vulcano più attivo d'Europa in questo periodo?", "intent": "ALTRO" },
+    { "text": "Spiegami come si fa a meditare correttamente.", "intent": "ALTRO" },
+    { "text": "Chi è stato il primo navigatore a circumnavigare il globo?", "intent": "ALTRO" },
+    { "text": "Qual è la parola italiana più difficile da pronunciare per gli stranieri?", "intent": "ALTRO" },
+    { "text": "Dimmi se il mio fuso orario è impostato correttamente.", "intent": "ALTRO" },
+    { "text": "Qual è la velocità di rotazione della Terra su se stessa?", "intent": "ALTRO" },
+    { "text": "Sapresti dirmi chi ha vinto il premio Nobel per la pace quest'anno?", "intent": "ALTRO" },
+    { "text": "Qual è la differenza tra un monitor LED e uno OLED?", "intent": "ALTRO" },
+    { "text": "Cerca su Wikipedia la biografia di Marie Curie.", "intent": "ALTRO" },
+    { "text": "Dimmi se le piante grasse hanno bisogno di molta luce.", "intent": "ALTRO" },
+    { "text": "Qual è il peso specifico del ferro?", "intent": "ALTRO" },
+    { "text": "Sapresti dirmi come si chiama il protagonista di 'Matrix'?", "intent": "ALTRO" },
+
+    {"text": "Sposta la riunione di domani dalle 10 alle 11.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia l'orario del dentista, metti le 15:00 invece delle 14:00.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa l'incontro con Marco a venerdì prossimo.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Anticipa la lezione di yoga alle 18:30.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica il luogo dell'appuntamento, non più in centro ma in ufficio.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma la call con i clienti per lunedì mattina.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia l'oggetto dell'evento da 'Pranzo' a 'Riunione strategica'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'esame di storia a mercoledì 20.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna l'orario della palestra: oggi vado alle 19.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Puoi spostare la cena con Giulia a sabato sera?", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica il promemoria della spesa per le 17:00.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la visita oculistica di mezz'ora in avanti.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia il giorno della consegna del pacco a domani.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna l'impegno di stasera, saremo in 4 invece di 2.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta il volo di ritorno alla settimana successiva.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma l'allenamento a mercoledì pomeriggio.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia la descrizione dell'evento in 'Importante'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'appuntamento dal parrucchiere a martedì alle 10.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Puoi cambiare l'ora della riunione su Zoom?", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Anticipa la partenza di due ore.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la scadenza del report al 30 del mese.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia il titolo del promemoria in 'Chiamare avvocato'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa il ricevimento del professore a giovedì.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna l'indirizzo della festa di stasera.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta il corso di inglese alle 14:00.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica la durata della riunione, mettila di due ore.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia il giorno dell'allenamento di nuoto.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma la visita medica per il mese prossimo.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'uscita con gli amici a domenica pomeriggio.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna l'evento 'Taglio capelli' per le 16:30.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta il meeting con il boss a fine giornata.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia l'appuntamento delle 9:00 e mettilo alle 10:30.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa la consegna dei compiti a dopodomani.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la lezione di pianoforte a venerdì sera.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'evento di oggi: aggiungi 'Portare documenti'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia l'orario della sveglia di domani mattina.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta il pranzo con i nonni alla prossima domenica.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna l'impegno 'Revisione auto' per venerdì.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la call di brainstorming alle 15:45.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma il colloquio per martedì alle 11.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia la nota dell'evento in 'Sala riunioni 3'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta il webinar a mercoledì alle 18.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa il ritiro del passaporto alla prossima settimana.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'incontro con il tutor a lunedì pomeriggio.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'orario del volo, è stato spostato alle 21.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia il giorno della partita di calcetto.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna il promemoria: ricordami di comprare anche il pane.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'aperitivo con i colleghi a giovedì sera.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma la conferenza per il 15 ottobre.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la seduta dal fisioterapista alle 8:00.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia l'ora dell'appuntamento in banca.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Anticipa la riunione di redazione a domani mattina.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la consegna della spesa alle 20:00.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna l'evento 'Cena': cambia il ristorante.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la lezione di guida a sabato mattina.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'orario della call internazionale.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'incontro con l'architetto a mercoledì prossimo.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia il titolo dell'evento in 'Revisione Budget'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma il check-up medico per lunedì 12.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la serata cinema a domani sera.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna la nota dell'appuntamento: 'Portare laptop'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la scadenza della bolletta al 25 del mese.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa il meeting del team di un'ora.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la gita fuori porta a domenica.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'orario del corso di cucina alle 19:30.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia il giorno della visita dal veterinario.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'appuntamento con l'idraulico a oggi pomeriggio.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma la sessione di studio per domani alle 9.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta il ritiro dell'auto a venerdì alle 17.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna l'evento 'Compleanno': cambia la location.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia l'orario della sveglia ricorrente.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la call con il fornitore a martedì alle 14.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'evento 'Palestra', metti 18:00 invece di 17:00.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la riunione di condominio a lunedì sera.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa la lezione di tennis a sabato alle 11.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta il pranzo di lavoro a mercoledì alle 13.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna la descrizione del meeting: 'Discussione piano X'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia la data dell'anniversario in agenda.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'incontro con il notaio a giovedì pomeriggio.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma il weekend in montagna per fine mese.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'appuntamento con la banca alle 11:45.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'orario del check-in dell'hotel.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la scadenza dell'assicurazione al 10 giugno.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna l'evento 'Tagliando auto': metti giovedì.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia il nome dell'evento da 'Cena' a 'Compleanno Andrea'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la lezione di danza a lunedì pomeriggio.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa la call di allineamento di 15 minuti.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta il concerto in agenda a sabato 25.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica la nota dell'evento: 'Presentare slide'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la consegna del progetto a domani alle 12.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna l'orario del treno nel calendario.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'appuntamento dal fisioterapista a domani alle 16.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia l'oggetto del meeting in 'Recruiting'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la visita dal meccanico a sabato alle 9.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma la serata giochi con la famiglia.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'evento 'Piscina' alle ore 20:15.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa la riunione marketing a venerdì mattina.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta il promemoria 'Medicine' alle 22:00.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'evento 'Corso aggiornamento' per le 9:00.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia il giorno della call settimanale.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la presentazione commerciale a lunedì.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna la location dell'incontro con il cliente.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la scadenza del bando a giovedì mattina.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma la gita in bici per domenica prossima.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'orario del webinar di un'ora in avanti.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia il titolo dell'evento in 'Riunione strategica Q3'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'appuntamento dal dentista a mercoledì alle 11.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica la durata della sessione di studio a 3 ore.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la lezione di chitarra alle 17:00.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna l'impegno 'Banca': metti venerdì pomeriggio.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la cena di lavoro a lunedì 18.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa l'incontro con l'avvocato di due giorni.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la partenza del viaggio alle 5 del mattino.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma la call con il team IT per domani.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia l'orario della sveglia per il weekend.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'appuntamento con la dietista a sabato.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'evento 'Uscita amici': cambia il pub.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la lezione di pilates alle 19:45.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna la descrizione del meeting in agenda.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la consegna della torta a sabato alle 16.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma il check-in volo per stasera alle 22.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'incontro con il consulente a domani alle 15.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia il giorno del corso di yoga.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa la scadenza della tesi a lunedì.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'appuntamento dal pediatra alle 10:30.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna l'evento 'Calcetto': sposta al mercoledì.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'orario dell'incontro su Skype.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la visita oculistica a martedì 12.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia l'oggetto dell'evento in 'Pianificazione Progetto'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la lezione di fotografia alle 18:30.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma la manutenzione della caldaia.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'aperitivo a domani alle 19:15.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa il pranzo con il collega di mezz'ora.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la call di aggiornamento a venerdì.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna la nota dell'evento 'Palestra': 'Gambe'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la riunione plenaria alle 14:00.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'evento 'Dentista': metti lunedì.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'uscita in montagna a domenica mattina.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia l'orario della lezione di violino.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma l'incontro con l'agente immobiliare.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la scadenza del pagamento a mercoledì.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna l'impegno 'Revisione': sposta alle 10:45.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'evento 'Cena amici' a sabato prossimo.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa la consegna dei documenti a domani mattina.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la lezione di spagnolo alle 16:15.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'orario del check-out al 15 settembre.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia il titolo dell'evento in 'Briefing'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'incontro con la sarta a venerdì pomeriggio.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna la descrizione dell'evento 'Corsa'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la call con l'ufficio estero alle 9:30.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma la visita medica per il prossimo lunedì.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'appuntamento con l'estetista alle 11.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa il meeting operativo di due ore.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la lezione di crossfit a mercoledì sera.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica la nota dell'evento: 'Chiedere fattura'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia il giorno della lezione di canto.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'incontro con il grafico a giovedì mattina.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna l'orario del colloquio telefonico.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la scadenza dell'invio file alle 23:59.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma l'uscita al museo per domenica 20.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'appuntamento dal commercialista alle 14:30.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa la call di vendita a domani pomeriggio.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la lezione di surf a sabato mattina.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'evento 'Studio': sposta a mercoledì.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia l'orario del corso di teatro alle 20:30.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'incontro con il pediatra a giovedì 15.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna l'impegno 'Banca': cambia filiale.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la cena di gala a sabato sera alle 21.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa la scadenza del report settimanale.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la lezione di meditazione alle 7:30.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'oggetto del meeting in 'Feedback'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'appuntamento con la scuola alle 16:00.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma la visita dermatologica per ottobre.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la lezione di scherma alle 18:00.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna la nota dell'evento: 'Sito web'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la call con il manager alle 10:15.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa l'incontro con la banca di un giorno.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la lezione di cucito a giovedì pomeriggio.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'orario della sveglia per lunedì.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia il giorno della cena di compleanno.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'appuntamento dal fisioterapista alle 19.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna l'impegno 'Spesa': sposta a stasera.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la riunione di team alle 9:45.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa la lezione di disegno a sabato.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la call di progetto alle 17:15.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma il pranzo con Marco per venerdì.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'evento 'Yoga' alle ore 18:45.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica la descrizione dell'evento 'Ufficio'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'appuntamento dal dentista a giovedì mattina.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia l'orario della lezione di batteria.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa l'incontro con il fornitore a martedì.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la scadenza del progetto a venerdì sera.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna la location del meeting in agenda.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la cena con i genitori a domenica alle 20.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'orario del check-in aereo nel calendario.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la lezione di spagnolo alle 15:30.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma la manutenzione auto per sabato.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'appuntamento con l'ortopedico alle 12.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa la call con l'agenzia di un'ora.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la lezione di nuoto a mercoledì pomeriggio.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna la nota dell'evento: 'Consegna report'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'incontro con il partner alle 11:30.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'orario del corso online alle 21:00.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia il giorno della riunione settimanale.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'appuntamento dal veterinario a oggi alle 18.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa la scadenza della bolletta a domani.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la lezione di pilates a venerdì mattina.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna l'evento 'Palestra': sposta a domani alle 7.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la call di allineamento alle 16:45.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica la durata del meeting a 45 minuti.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma l'uscita con gli amici per sabato sera.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'appuntamento con la sarta alle 10:15.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa l'incontro con il cliente a giovedì.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la lezione di musica alle 17:30.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna la descrizione dell'evento 'Cena lavoro'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la call con il fornitore alle 14:15.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'orario della sveglia per mercoledì.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia il giorno della lezione di fotografia.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'appuntamento dal commercialista a lunedì.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa la scadenza dell'invio tesi a venerdì.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la lezione di yoga alle 19:15.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna l'evento 'Dentista': sposta a oggi alle 15.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la call di brainstorming alle 10:30.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica la location dell'incontro con il tutor.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma la serata cinema per martedì sera.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'appuntamento dal parrucchiere alle 11:30.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa la scadenza del report mensile.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la lezione di guida a domani alle 9.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna la nota dell'evento 'Spesa': 'Frutta'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la riunione di team alle 14:45.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'orario della lezione di ballo alle 20:15.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'incontro con l'avvocato a mercoledì 20.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa la call di progetto di mezz'ora.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'impegno di nuoto a lunedì mattina.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna l'evento 'Revisione Auto' a venerdì prossimo.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'orario del volo per Roma alle 14:20.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'evento 'Cena con i suoceri', cambia ristorante.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa la call di mezz'ora, ho un imprevisto.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma il weekend a Milano per il mese prossimo.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la lezione di pianoforte a martedì alle 18.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna la nota del meeting: aggiungi 'Portare bozze'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia l'oggetto del calendario da 'Lavoro' a 'Emergenza'.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'appuntamento col pediatra a dopodomani.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'ora del check-in, arrivo alle 19 invece delle 18.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa la scadenza della rata a lunedì 25.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma la gita al lago per la prossima domenica.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'evento 'Corso Inglese' alle ore 16:30.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna l'indirizzo dell'ufficio per l'appuntamento di domani.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta la riunione con i capi a giovedì pomeriggio.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'evento 'Piscina', oggi vado alle 21.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa il ritiro dei risultati delle analisi.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia il giorno della lezione di canto a giovedì.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta l'appuntamento in banca alle ore 9:15.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Riprogramma l'incontro con la sarta a sabato alle 10.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Aggiorna l'evento 'Partita calcetto': spostata a stasera alle 22.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Sposta il mio promemoria 'Comprare regalo' a domani alle 10.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Modifica l'evento 'Sessione Studio': metti 3 ore di durata.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Posticipa l'inizio del seminario di venti minuti.", "intent": "UPDATE_EVENT_AGENDA"},
+    {"text": "Cambia la location della festa nel calendario.", "intent": "UPDATE_EVENT_AGENDA"}
+]
