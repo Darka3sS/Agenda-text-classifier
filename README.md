@@ -9,10 +9,6 @@ case that the folder/file paths inside the notebook have to be reviewed.
 
 You can download the trained model weights and configuration files from the [latest release](link-alla-tua-pagina-release).
 
-| File | Download Link |
-| :--- | :--- |
-| Full Checkpoint | [Download .zip](link-al-codice-sorgente-zip) |
-
 For the first model there is the load function "from_pretrained()" from Hugging Face interface to use the model. For the second model, there is a customize function called "predict_w2v()" to use the model and to load the model is necessary execute the following piece of code:
 
 """
