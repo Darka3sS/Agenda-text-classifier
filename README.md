@@ -7,7 +7,7 @@ This project implements a multi-class text classifier for the Italian language, 
 To use the notebook file "Agenda_text_classifier.ipynb" i advise you to open it with Google Colab (where the project was developed) otherwise, if used in local, some libraries are needed or even dont needed to reinstall. Please remember in any 
 case that the folder/file paths inside the notebook have to be reviewed. 
 
-You can download the trained model weights and configuration files from the [latest release](link-alla-tua-pagina-release).
+You can download the trained model weights and configuration files from the [latest release](https://github.com/Darka3sS/Agenda-text-classifier-Italian-language-/releases/tag/v-LSTM).
 
 For the first model there is the load function "from_pretrained()" from Hugging Face interface to use the model. For the second model, there is a customize function called "predict_w2v()" to use the model and to load the model is necessary execute the following piece of code:
 
